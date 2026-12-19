@@ -41,10 +41,10 @@ Computer Engineering student at **Abdullah Gül University** with a strong inter
 
 ### GitHub Stats
 
-&lt;p align=&quot;left&quot;&gt;
-  &lt;img src=&quot;https://github-readme-stats.vercel.app/api?username=Lufi735&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&quot; alt=&quot;Lufi735 GitHub Stats&quot; height=&quot;165&quot; /&gt;
-  &lt;img src=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=Lufi735&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&quot; alt=&quot;Lufi735 Top Languages&quot; height=&quot;165&quot; /&gt;
-&lt;/p&gt;
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Lufi735&show_icons=true&theme=tokyonight&hide_border=true" alt="Lufi735 GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lufi735&layout=compact&theme=tokyonight&hide_border=true" alt="Lufi735 Top Languages" height="165" />
+</p>
 
 ---
 
